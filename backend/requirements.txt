@@ -1,0 +1,11 @@
+fastapi
+python-multipart
+uvicorn
+python-dotenv
+pydantic
+manim
+google-genai
+langgraph
+supabase
+PyPDF2
+langchain-text-splitters
